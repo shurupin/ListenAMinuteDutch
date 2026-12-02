@@ -9,6 +9,11 @@
   "pos": "NOUN",
   "ru": "количество, число"
  },
+ "aan|ADP": {
+  "lemma": "aan",
+  "pos": "ADP",
+  "ru": "к, на, о (denken aan — думать о)"
+ },
  "acht|NUM": {
   "lemma": "acht",
   "pos": "NUM",
@@ -18,6 +23,16 @@
   "lemma": "afvragen",
   "pos": "VERB",
   "ru": "задаваться вопросом (zich afvragen)"
+ },
+ "allemaal|ADV": {
+  "lemma": "allemaal",
+  "pos": "ADV",
+  "ru": "все, всё"
+ },
+ "alles|PRON": {
+  "lemma": "alles",
+  "pos": "PRON",
+  "ru": "всё"
  },
  "als|SCONJ": {
   "lemma": "als",
@@ -39,10 +54,30 @@
   "pos": "ADV",
   "ru": "иначе, по-другому"
  },
+ "avond|NOUN": {
+  "lemma": "avond",
+  "pos": "NOUN",
+  "ru": "вечер (’s avonds — вечером)"
+ },
+ "beetje|NOUN": {
+  "lemma": "beetje",
+  "pos": "NOUN",
+  "ru": "немного (een beetje)"
+ },
  "belanden|VERB": {
   "lemma": "belanden",
   "pos": "VERB",
   "ru": "оказаться, попасть (куда-то)"
+ },
+ "betalen|VERB": {
+  "lemma": "betalen",
+  "pos": "VERB",
+  "ru": "платить (goed betaald krijgen — хорошо получать)"
+ },
+ "bewaren|VERB": {
+  "lemma": "bewaren",
+  "pos": "VERB",
+  "ru": "хранить, откладывать"
  },
  "bezorgd|ADJ": {
   "lemma": "bezorgd",
@@ -79,6 +114,11 @@
   "pos": "NOUN",
   "ru": "день"
  },
+ "dat|DET": {
+  "lemma": "dat",
+  "pos": "DET",
+  "ru": "что; тот, это"
+ },
  "dat|PRON": {
   "lemma": "dat",
   "pos": "PRON",
@@ -98,6 +138,16 @@
   "lemma": "de",
   "pos": "DET",
   "ru": "(опр. артикль de)"
+ },
+ "die|PRON": {
+  "lemma": "die",
+  "pos": "PRON",
+  "ru": "который; тот"
+ },
+ "ding|NOUN": {
+  "lemma": "ding",
+  "pos": "NOUN",
+  "ru": "вещь"
  },
  "doen|VERB": {
   "lemma": "doen",
@@ -184,15 +234,50 @@
   "pos": "VERB",
   "ru": "ехать на велосипеде"
  },
+ "gaan|VERB": {
+  "lemma": "gaan",
+  "pos": "VERB",
+  "ru": "идти, ехать"
+ },
  "gebeuren|VERB": {
   "lemma": "gebeuren",
   "pos": "VERB",
   "ru": "происходить, случаться"
  },
+ "geen|DET": {
+  "lemma": "geen",
+  "pos": "DET",
+  "ru": "не, никакой"
+ },
+ "geld|NOUN": {
+  "lemma": "geld",
+  "pos": "NOUN",
+  "ru": "деньги"
+ },
+ "gelijk|ADJ": {
+  "lemma": "gelijk",
+  "pos": "ADJ",
+  "ru": "одинаковый (gelijk hebben — быть правым)"
+ },
+ "geloven|VERB": {
+  "lemma": "geloven",
+  "pos": "VERB",
+  "ru": "верить"
+ },
  "gevaarlijk|ADJ": {
   "lemma": "gevaarlijk",
   "pos": "ADJ",
   "ru": "опасный"
+ },
+ "geven|VERB": {
+  "lemma": "geven",
+  "pos": "VERB",
+  "ru": "давать"
+ },
+ "gevoel|NOUN": {
+  "lemma": "gevoel",
+  "pos": "NOUN",
+  "ru": "чувство"
  },
  "goedemorgen|ADV": {
   "lemma": "goedemorgen",
@@ -229,6 +314,11 @@
   "pos": "ADJ",
   "ru": "очень; целый"
  },
+ "heer|NOUN": {
+  "lemma": "heer",
+  "pos": "NOUN",
+  "ru": "господин (mijn ouwe heer — мой старик, отец)"
+ },
  "het|DET": {
   "lemma": "het",
   "pos": "DET",
@@ -259,10 +349,20 @@
   "pos": "NOUN",
   "ru": "голова"
  },
+ "houden|VERB": {
+  "lemma": "houden",
+  "pos": "VERB",
+  "ru": "держать (houden van — любить)"
+ },
  "huis|NOUN": {
   "lemma": "huis",
   "pos": "NOUN",
   "ru": "дом"
+ },
+ "iets|PRON": {
+  "lemma": "iets",
+  "pos": "PRON",
+  "ru": "что-то, кое-что"
  },
  "ik|PRON": {
   "lemma": "ik",
@@ -273,6 +373,21 @@
   "lemma": "in",
   "pos": "ADP",
   "ru": "в"
+ },
+ "je|DET": {
+  "lemma": "je",
+  "pos": "DET",
+  "ru": "твой"
+ },
+ "je|PRON": {
+  "lemma": "je",
+  "pos": "PRON",
+  "ru": "ты, тебя, тебе"
+ },
+ "jongen|NOUN": {
+  "lemma": "jongen",
+  "pos": "NOUN",
+  "ru": "парень, мальчик"
  },
  "kaas|NOUN": {
   "lemma": "kaas",
@@ -294,6 +409,11 @@
   "pos": "NOUN",
   "ru": "кухня"
  },
+ "klein|ADJ": {
+  "lemma": "klein",
+  "pos": "ADJ",
+  "ru": "маленький"
+ },
  "koffie|NOUN": {
   "lemma": "koffie",
   "pos": "NOUN",
@@ -308,6 +428,16 @@
   "lemma": "kop",
   "pos": "NOUN",
   "ru": "чашка; голова"
+ },
+ "krijgen|VERB": {
+  "lemma": "krijgen",
+  "pos": "VERB",
+  "ru": "получать"
+ },
+ "kunnen|AUX": {
+  "lemma": "kunnen",
+  "pos": "AUX",
+  "ru": "мочь"
  },
  "kwijtraken|VERB": {
   "lemma": "kwijtraken",
@@ -344,6 +474,11 @@
   "pos": "ADV",
   "ru": "обычно, чаще всего"
  },
+ "mens|NOUN": {
+  "lemma": "mens",
+  "pos": "NOUN",
+  "ru": "человек (mensen — люди)"
+ },
  "met|ADP": {
   "lemma": "met",
   "pos": "ADP",
@@ -359,10 +494,30 @@
   "pos": "PRON",
   "ru": "мой"
  },
+ "mij|PRON": {
+  "lemma": "mij",
+  "pos": "PRON",
+  "ru": "меня, мне"
+ },
+ "misschien|ADV": {
+  "lemma": "misschien",
+  "pos": "ADV",
+  "ru": "может быть"
+ },
  "moeder|NOUN": {
   "lemma": "moeder",
   "pos": "NOUN",
   "ru": "мать, мама"
+ },
+ "moeten|AUX": {
+  "lemma": "moeten",
+  "pos": "AUX",
+  "ru": "должен, надо"
+ },
+ "mooi|ADJ": {
+  "lemma": "mooi",
+  "pos": "ADJ",
+  "ru": "красивый"
  },
  "naar|ADP": {
   "lemma": "naar",
@@ -378,6 +533,26 @@
   "lemma": "niet",
   "pos": "ADV",
   "ru": "не"
+ },
+ "nieuw|ADJ": {
+  "lemma": "nieuw",
+  "pos": "ADJ",
+  "ru": "новый"
+ },
+ "nodig|ADJ": {
+  "lemma": "nodig",
+  "pos": "ADJ",
+  "ru": "нужный (nodig hebben — нуждаться)"
+ },
+ "nooit|ADV": {
+  "lemma": "nooit",
+  "pos": "ADV",
+  "ru": "никогда"
+ },
+ "nu|ADV": {
+  "lemma": "nu",
+  "pos": "ADV",
+  "ru": "сейчас"
  },
  "ochtend|NOUN": {
   "lemma": "ochtend",
@@ -429,6 +604,11 @@
   "pos": "ADP",
   "ru": "на"
  },
+ "oud|ADJ": {
+  "lemma": "oud",
+  "pos": "ADJ",
+  "ru": "старый (разг. ouwe)"
+ },
  "over|ADP": {
   "lemma": "over",
   "pos": "ADP",
@@ -474,6 +654,16 @@
   "pos": "VERB",
   "ru": "спать"
  },
+ "sommig|DET": {
+  "lemma": "sommig",
+  "pos": "DET",
+  "ru": "некоторые"
+ },
+ "sorry|INTJ": {
+  "lemma": "sorry",
+  "pos": "INTJ",
+  "ru": "извини(те)"
+ },
  "stoten|VERB": {
   "lemma": "stoten",
   "pos": "VERB",
@@ -499,10 +689,30 @@
   "pos": "ADV",
   "ru": "слишком"
  },
+ "tijd|NOUN": {
+  "lemma": "tijd",
+  "pos": "NOUN",
+  "ru": "время"
+ },
  "toch|ADV": {
   "lemma": "toch",
   "pos": "ADV",
   "ru": "всё же, тем не менее"
+ },
+ "toen|SCONJ": {
+  "lemma": "toen",
+  "pos": "SCONJ",
+  "ru": "когда (в прошлом)"
+ },
+ "uitgeven|VERB": {
+  "lemma": "uitgeven",
+  "pos": "VERB",
+  "ru": "тратить"
+ },
+ "uit|ADP": {
+  "lemma": "uit",
+  "pos": "ADP",
+  "ru": "из (uitgaan — идти развлекаться)"
  },
  "uur|NOUN": {
   "lemma": "uur",
@@ -554,6 +764,16 @@
   "pos": "ADJ",
   "ru": "далёкий; далеко"
  },
+ "vinden|VERB": {
+  "lemma": "vinden",
+  "pos": "VERB",
+  "ru": "находить; считать (wat vind je van — что ты думаешь о)"
+ },
+ "voor|ADP": {
+  "lemma": "voor",
+  "pos": "ADP",
+  "ru": "для, за, на"
+ },
  "vriendin|NOUN": {
   "lemma": "vriendin",
   "pos": "NOUN",
@@ -569,10 +789,25 @@
   "pos": "ADV",
   "ru": "при котором, во время которого"
  },
+ "waarop|ADV": {
+  "lemma": "waarop",
+  "pos": "ADV",
+  "ru": "на котором; когда"
+ },
+ "waar|ADV": {
+  "lemma": "waar",
+  "pos": "ADV",
+  "ru": "где"
+ },
  "wandelen|VERB": {
   "lemma": "wandelen",
   "pos": "VERB",
   "ru": "гулять, ходить пешком; een wandelend ongeluk — ходячее несчастье"
+ },
+ "wat|PRON": {
+  "lemma": "wat",
+  "pos": "PRON",
+  "ru": "что; немного"
  },
  "weekend|NOUN": {
   "lemma": "weekend",
@@ -603,6 +838,11 @@
   "lemma": "we",
   "pos": "PRON",
   "ru": "мы"
+ },
+ "willen|VERB": {
+  "lemma": "willen",
+  "pos": "VERB",
+  "ru": "хотеть"
  },
  "zeggen|VERB": {
   "lemma": "zeggen",
@@ -639,6 +879,11 @@
   "pos": "PRON",
   "ru": "его"
  },
+ "zijn|VERB": {
+  "lemma": "zijn",
+  "pos": "VERB",
+  "ru": "быть, находиться"
+ },
  "zorg|NOUN": {
   "lemma": "zorg",
   "pos": "NOUN",
@@ -653,5 +898,10 @@
   "lemma": "zullen",
   "pos": "AUX",
   "ru": "вспом. глагол будущего; zou — бы"
+ },
+ "’s|DET": {
+  "lemma": "’s",
+  "pos": "DET",
+  "ru": "(стар. артикль des: ’s avonds — вечером)"
  }
 }

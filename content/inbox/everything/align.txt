@@ -1,0 +1,186 @@
+# Word correspondences: Dutch = English = Russian (one unit per line, "# N" = sentence N).
+# Words are matched left to right, case-insensitive; a side may stay empty.
+
+# 1
+Wat = What = Что
+vind = think = думаешь
+je = you = ты
+van = about = о
+geld = money = деньгах
+
+# 2
+Ik = I = Я
+denk = think = думаю
+er aan = about it = о них
+de hele = all the = всё
+tijd = time = время
+
+# 3
+Ik = I = Я
+weet = know = знаю
+dat = = что
+geld = money = деньги
+niet is = isn't = это не
+alles = everything = всё
+in het = in = в
+leven = life = жизни
+maar = but = но
+we = we = нам
+hebben nodig = need = нужны
+het = it = они
+allemaal = all = всем
+
+# 4
+Ik = I = Я
+krijg betaald = get money = получаю деньги
+goed = good = хорошие
+voor = for = за
+mijn = my = свою
+werk = work = работу
+
+# 5
+Maar = But = Но
+waar = where = где
+het = it = они
+nu = now = сейчас
+
+# 6
+Ik = I = Я
+weet = know = знаю
+echt = really = действительно
+niet = don't = не
+
+# 7
+Het is = It's = Их нет
+er = there =
+nooit = never = никогда
+als = when = когда
+ik = I = мне
+het = it = они
+nodig heb = need = нужны
+
+# 8
+Sommige = Some = Некоторые
+mensen = people = люди
+zeggen = say = говорят
+dat = = что
+geld = money = деньги
+je = you = тебе
+geen kan = can't = не могут
+geven = make = приносить
+goed gevoel = feel good = радость
+
+# 9
+Ik = I = Я
+geloof = believe = верю
+ze = them = им
+niet = don't = не
+
+# 10
+Ik = I = Я
+denk = think = думаю
+dat = = что
+een beetje = a little = немного
+meer = more = больше
+geld = money = денег
+zou maken = would make = сделало бы
+mijn = my = мою
+leven = life = жизнь
+veel = much = намного
+beter = better = лучше
+
+# 11
+Ik = I = У меня
+zou kunnen = could = мог бы
+hebben = have = быть
+nieuw = new = новый
+huis = home = дом
+groot = big = большой
+en = and = и
+mooi = nice = красивый
+huis = one =
+
+# 12
+Ik = I = Я
+zou = would = бы
+nooit = never = никогда не
+zeggen = say = говорил
+Sorry = Sorry = Извините
+ik = I = я
+kan niet = can't = не могу
+als = when = когда
+de jongens = the guys = ребята
+van = from = с
+mijn werk = work = работы
+’s avonds = at night = вечером
+willen = want = хотят
+uit gaan = go out = куда-нибудь пойти
+
+# 13
+Mijn = My = Мой
+ouwe heer = old man = старик
+vertelde = told = сказал
+me = me = мне
+iets = something = кое-что
+toen = when = когда
+ik = I = я
+klein = little = маленьким
+was = was = был
+
+# 14
+Hij = He = Он
+zei = said = сказал
+Geef uit = put = трать
+niet = Don't = Не
+al = all = все
+je = your = свои
+geld = money = деньги
+aan = into = на
+dingen = things = вещи
+die = = которые
+je = you = тебе
+niet = don't = не
+nodig hebt = need = нужны
+
+# 15
+Bewaar = Keep = Отложи
+wat = some = немного
+voor = for = на
+een = a = тот
+dag = day = день
+waarop = when = когда
+je = you = тебе
+het = it = они
+echt = really = действительно
+nodig hebt = need = понадобятся
+
+# 16
+Ik = I = Я
+denk = think = думаю
+hij = he = он
+gelijk had = was right = был прав
+
+# 17
+Ik = I = Мне
+zou moeten = should = следует
+doen = do = делать
+wat = what = то что
+hij = he = он
+zei = said = сказал
+
+# 18
+Ik = I = Я
+hou van = love = люблю
+geld = money = деньги
+maar = but = но
+geld = money = деньги
+houdt van = love = любят
+niet = doesn't = не
+mij = me = меня
+
+# 19
+Misschien = Maybe = Может быть
+op een dag = one day = однажды
+het = it = они
+zal = will =
+van me houden = = меня полюбят

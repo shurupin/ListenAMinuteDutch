@@ -161,6 +161,11 @@ export const TOPICS: [string, string][] = [
   ['Zoos', 'Dierentuinen'],
 ];
 
+// Starter lessons written only with the 200 most frequent English words (SUBTLEX).
+// Shown as their own section above the A–Z topics.
+export const STARTER_HEAD = '0-200';
+export const STARTER_TOPICS: [string, string][] = [['Everything', 'Alles']];
+
 export function topicSlug(en: string): string {
   return en.toLowerCase().replace(/'/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }

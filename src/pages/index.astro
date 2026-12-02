@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { LETTER_ROWS, TOPICS, topicSlug } from '../data/topics';
+import { LETTER_ROWS, STARTER_HEAD, STARTER_TOPICS, TOPICS, topicSlug } from '../data/topics';
 
 const lessons = await getCollection('lessons');
 const lessonIds = new Set(lessons.map((l) => l.id));
@@ -15,9 +15,15 @@ for (const [en, nl] of TOPICS) {
   if (!byLetter.has(letter)) byLetter.set(letter, []);
   byLetter.get(letter)!.push({ en, nl, slug, hasLesson: lessonIds.has(slug) });
 }
+byLetter.set(
+  STARTER_HEAD,
+  STARTER_TOPICS.map(([en, nl]) => ({ en, nl, slug: topicSlug(en), hasLesson: lessonIds.has(topicSlug(en)) })),
+);
+// The starter section goes first; tones are offset so the A–Z rows keep their colors.
+const rows = [[[STARTER_HEAD]], ...LETTER_ROWS];
 
 // Lessons that don't belong to any topic yet (e.g. the demo lesson).
-const topicSlugs = new Set(TOPICS.map(([en]) => topicSlug(en)));
+const topicSlugs = new Set([...TOPICS, ...STARTER_TOPICS].map(([en]) => topicSlug(en)));
 const otherLessons = lessons
   .filter((l) => !topicSlugs.has(l.id))
   .sort((a, b) => a.data.level.localeCompare(b.data.level) || a.data.order - b.data.order);
@@ -30,10 +36,10 @@ const tone = (row: number, col: number) => ((((col - row) % 3) + 3) % 3) + 1;
     <h1 class="hero">Minuutje</h1>
     <p class="tagline">{TOPICS.length} тем · короткие тексты на голландском (A1–A2) с озвучкой · Luister maar!</p>
 
-    {LETTER_ROWS.map((row, r) => (
+    {rows.map((row, r) => (
       <div class="row">
         {row.map((letters, c) => (
-          <div class={`col tone-${tone(r, c)}`}>
+          <div class={`col tone-${tone(r - 1, c)}`}>
             {letters.map((letter) => (
               <section aria-label={letter}>
                 <h2 class="head">{letter}</h2>

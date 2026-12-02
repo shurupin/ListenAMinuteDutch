@@ -1,0 +1,57 @@
+{
+  "title": "Alles",
+  "level": "A1",
+  "topic": "Money",
+  "order": 2,
+  "overrides": {
+    "denk": {
+      "lemma": "denken",
+      "pos": "VERB"
+    },
+    "aan": {
+      "lemma": "aan",
+      "pos": "ADP"
+    },
+    "ouwe": {
+      "lemma": "oud",
+      "pos": "ADJ"
+    }
+  },
+  "syntax": {
+    "2:er": "O",
+    "2:aan": "O",
+    "2:de": "D",
+    "2:tijd": "D",
+    "3:dat": "-",
+    "3:geld": "S",
+    "3:niet": "P",
+    "3:alles": "P",
+    "3:nodig": "P",
+    "5:nu": "D",
+    "6:niet": "P",
+    "7:er": "D",
+    "7:nodig": "P",
+    "8:dat": "-",
+    "8:geld": "S",
+    "9:niet": "P",
+    "10:dat": "-",
+    "10:een": "S",
+    "10:beetje": "S",
+    "10:meer": "S",
+    "10:geld": "S",
+    "10:veel": "D",
+    "10:beter": "D",
+    "12:niet": "P",
+    "12:’s": "D",
+    "12:avonds": "D",
+    "12:uit": "P",
+    "14:niet": "P",
+    "14:al": "A",
+    "14:je": "A",
+    "14:nodig": "P",
+    "15:voor": "D",
+    "15:nodig": "P",
+    "16:gelijk": "P",
+    "18:niet": "P"
+  }
+}
