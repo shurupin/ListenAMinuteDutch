@@ -621,6 +621,15 @@ export default function Reader({ slug, data, gloss, counts, enWords = {} }: Prop
             <button class={saved[sel.key] ? 'pill pill-star on' : 'pill pill-star'} onClick={() => toggleSave(selected!)}>
               <IconStar size={15} filled={!!saved[sel.key]} /><span>{saved[sel.key] ? 'В моих словах' : 'В мои слова'}</span>
             </button>
+            <a
+              class="forvo"
+              href={`https://nl.forvo.com/search/${encodeURIComponent(sel.t.toLowerCase())}/nl/`}
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Произношение носителями на Forvo"
+            >
+              Forvo ↗
+            </a>
           </div>
         </div>
       )}
